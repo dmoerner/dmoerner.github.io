@@ -1,0 +1,17 @@
+baseURL = 'https://moerner.com'
+languageCode = 'en-us'
+title = 'Daniel Moerner'
+theme = 'paper'
+
+[params]
+rss = true
+github = 'dmoerner'
+author = 'Daniel Moerner'
+
+[menu]
+
+[[menu.main]]
+identifier = "about"
+name = "About"
+url = "/about/"
+weight = 10
