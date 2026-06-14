@@ -15,3 +15,7 @@ identifier = "about"
 name = "About"
 url = "/about/"
 weight = 10
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
